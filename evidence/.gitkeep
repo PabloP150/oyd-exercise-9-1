@@ -1,0 +1,4 @@
+# Place screenshots here:
+#   log-group.png      -> CloudWatch > Log groups showing /finapi/dev
+#   alarm.png          -> CloudWatch alarm in ALARM or OK state
+#   sns-confirmed.png  -> SNS subscription with status "Confirmed"
