@@ -4,10 +4,11 @@ variable "aws_region" {
   default     = "us-east-2"
 }
 
-variable "alb_arn_suffix" {
-  description = "ARN suffix of your ALB (from the AWS console, e.g. app/my-alb/abc123def456)"
-  type        = string
-}
+# Commented out per instructor guidance — no ALB deployed in this account.
+# variable "alb_arn_suffix" {
+#   description = "ARN suffix of your ALB (from the AWS console, e.g. app/my-alb/abc123def456)"
+#   type        = string
+# }
 
 variable "notification_email" {
   description = "Email address that receives CloudWatch alarm notifications"

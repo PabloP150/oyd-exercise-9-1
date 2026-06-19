@@ -11,8 +11,7 @@ output "sns_topic_arn" {
 output "alarm_names" {
   description = "Names of the CloudWatch alarms created"
   value = [
-    aws_cloudwatch_metric_alarm.http_5xx.alarm_name,
-    aws_cloudwatch_metric_alarm.latency.alarm_name,
+    # ALB-based alarms (http_5xx, latency) are commented out — no ALB in account.
     aws_cloudwatch_metric_alarm.estimated_charges.alarm_name,
   ]
 }

@@ -3,10 +3,11 @@ variable "aws_region" {
   type        = string
 }
 
-variable "alb_arn_suffix" {
-  description = "ARN suffix of the ALB used as the LoadBalancer dimension"
-  type        = string
-}
+# Commented out per instructor guidance — ALB alarms are disabled (no ALB).
+# variable "alb_arn_suffix" {
+#   description = "ARN suffix of the ALB used as the LoadBalancer dimension"
+#   type        = string
+# }
 
 variable "notification_email" {
   description = "Email address subscribed to the SNS alerts topic and the budget"

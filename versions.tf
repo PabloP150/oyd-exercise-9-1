@@ -2,8 +2,10 @@ terraform {
   required_version = ">= 1.6"
   required_providers {
     aws = {
-      source  = "hashicorp/aws"
-      version = "~> 5.0"
+      source = "hashicorp/aws"
+      # Pinned below 5.83 to avoid a v5.100 routing regression with aliased
+      # providers + the AWS/Billing namespace (EstimatedCharges alarm).
+      version = ">= 5.40, < 5.83"
     }
   }
 }
